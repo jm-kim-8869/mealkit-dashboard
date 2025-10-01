@@ -1,0 +1,113 @@
+{
+  "documents": [],
+  "tables_parsed": [
+    {
+      "original_name": "reviews_with_sentiment",
+      "file_name": "reviews_with_sentiment_parsed.md",
+      "file_path": "/workspace/mealkit_dashboard/uploaded_files/tables/reviews_with_sentiment_parsed.md",
+      "file_type": "csv",
+      "category": "tables_parsed",
+      "summary": "Parsed content from reviews_with_sentiment (may be incomplete)",
+      "source_id": "1973246769643888644",
+      "note": "Excel parsing is incomplete, use source file for complete analysis"
+    },
+    {
+      "original_name": "logistics_leadtime",
+      "file_name": "logistics_leadtime_parsed.md",
+      "file_path": "/workspace/mealkit_dashboard/uploaded_files/tables/logistics_leadtime_parsed.md",
+      "file_type": "csv",
+      "category": "tables_parsed",
+      "summary": "Parsed content from logistics_leadtime (may be incomplete)",
+      "source_id": "1973246769643888642",
+      "note": "Excel parsing is incomplete, use source file for complete analysis"
+    },
+    {
+      "original_name": "mealkit_trends",
+      "file_name": "mealkit_trends_parsed.md",
+      "file_path": "/workspace/mealkit_dashboard/uploaded_files/tables/mealkit_trends_parsed.md",
+      "file_type": "csv",
+      "category": "tables_parsed",
+      "summary": "Parsed content from mealkit_trends (may be incomplete)",
+      "source_id": "1973246769643888643",
+      "note": "Excel parsing is incomplete, use source file for complete analysis"
+    },
+    {
+      "original_name": "competitor_price",
+      "file_name": "competitor_price_parsed.md",
+      "file_path": "/workspace/mealkit_dashboard/uploaded_files/tables/competitor_price_parsed.md",
+      "file_type": "csv",
+      "category": "tables_parsed",
+      "summary": "Parsed content from competitor_price (may be incomplete)",
+      "source_id": "1973246769643888640",
+      "note": "Excel parsing is incomplete, use source file for complete analysis"
+    },
+    {
+      "original_name": "export_requirements",
+      "file_name": "export_requirements_parsed.md",
+      "file_path": "/workspace/mealkit_dashboard/uploaded_files/tables/export_requirements_parsed.md",
+      "file_type": "csv",
+      "category": "tables_parsed",
+      "summary": "Parsed content from export_requirements (may be incomplete)",
+      "source_id": "1973246769643888641",
+      "note": "Excel parsing is incomplete, use source file for complete analysis"
+    }
+  ],
+  "tables_source_info": [
+    {
+      "original_name": "reviews_with_sentiment",
+      "file_name": "reviews_with_sentiment_source_info.json",
+      "file_path": "/workspace/mealkit_dashboard/uploaded_files/source_files/reviews_with_sentiment_source_info.json",
+      "file_type": "json",
+      "category": "tables_source_info",
+      "summary": "Source info for reviews_with_sentiment",
+      "source_id": "1973246769643888644"
+    },
+    {
+      "original_name": "logistics_leadtime",
+      "file_name": "logistics_leadtime_source_info.json",
+      "file_path": "/workspace/mealkit_dashboard/uploaded_files/source_files/logistics_leadtime_source_info.json",
+      "file_type": "json",
+      "category": "tables_source_info",
+      "summary": "Source info for logistics_leadtime",
+      "source_id": "1973246769643888642"
+    },
+    {
+      "original_name": "mealkit_trends",
+      "file_name": "mealkit_trends_source_info.json",
+      "file_path": "/workspace/mealkit_dashboard/uploaded_files/source_files/mealkit_trends_source_info.json",
+      "file_type": "json",
+      "category": "tables_source_info",
+      "summary": "Source info for mealkit_trends",
+      "source_id": "1973246769643888643"
+    },
+    {
+      "original_name": "competitor_price",
+      "file_name": "competitor_price_source_info.json",
+      "file_path": "/workspace/mealkit_dashboard/uploaded_files/source_files/competitor_price_source_info.json",
+      "file_type": "json",
+      "category": "tables_source_info",
+      "summary": "Source info for competitor_price",
+      "source_id": "1973246769643888640"
+    },
+    {
+      "original_name": "export_requirements",
+      "file_name": "export_requirements_source_info.json",
+      "file_path": "/workspace/mealkit_dashboard/uploaded_files/source_files/export_requirements_source_info.json",
+      "file_type": "json",
+      "category": "tables_source_info",
+      "summary": "Source info for export_requirements",
+      "source_id": "1973246769643888641"
+    }
+  ],
+  "images": [],
+  "summary": {
+    "total_files": 10,
+    "by_category": {
+      "documents": 0,
+      "tables_parsed": 5,
+      "tables_source_info": 5,
+      "images": 0
+    },
+    "processing_time": null
+  }
+}
